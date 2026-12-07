@@ -4,3 +4,7 @@
 vim.opt.spelllang = { "en", "cjk" }
 vim.opt.relativenumber = false -- 相対表示を無効化
 vim.opt.number = true -- 絶対表示を有効化
+
+if vim.g.neovide then
+  vim.o.guifont = "UDEV Gothic NF:h18"
+end
