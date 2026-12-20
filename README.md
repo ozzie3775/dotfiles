@@ -117,3 +117,5 @@ For more details, see the `doom/` directory.
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+`rex/themes/Dracula` is an unmodified copy of the theme from [dracula/ghostty](https://github.com/dracula/ghostty), Copyright (c) 2023 Dracula Theme, used under the [MIT License](rex/themes/LICENSE-Dracula).
