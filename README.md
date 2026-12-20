@@ -24,6 +24,7 @@ This repository contains configurations for various tools including **Doom Emacs
 - `vimrc`: Vim configuration.
 - `wezterm/`: WezTerm configuration.
 - `ghostty/`: Ghostty configuration.
+- `rex/`: [Rex](https://www.superlogical.com/rex/docs) configuration (`init.lua`).
 - `starship.toml`: Starship prompt configuration.
 - `bat/`: `bat` (cat clone with wings) configuration.
 - `skk`: SKK dictionary and behavior settings.

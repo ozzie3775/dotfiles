@@ -1,0 +1,16 @@
+-- tmux (~/.tmux.conf)
+rex.bind("ctrl+t>ctrl+t", "pane.send_key", { key = "ctrl+t" })
+rex.bind("ctrl+t>r", "client.config.reload")
+
+-- Ghostty (~/.config/ghostty/config)
+rex.bind("ctrl+m", "pane.send_key", { key = "enter" })
+rex.bind("ctrl+i", "pane.send_key", { key = "tab" })
+rex.bind("alt+h", "pane.focus", { direction = "left" })
+rex.bind("alt+j", "pane.focus", { direction = "down" })
+rex.bind("alt+k", "pane.focus", { direction = "up" })
+rex.bind("alt+l", "pane.focus", { direction = "right" })
+
+-- WezTerm (~/.config/wezterm/wezterm.lua)
+rex.bind("cmd+c", "pane.send_key", { key = "alt+c" })
+rex.bind("cmd+x", "pane.send_key", { key = "alt+x" })
+rex.bind("[IntlYen]", "pane.send_key", { key = "\\" })

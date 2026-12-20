@@ -23,6 +23,7 @@ LINKS=(
     "doom:$HOME/.config/doom"
     "ghostty:$HOME/.config/ghostty"
     "nvim:$HOME/.config/nvim"
+    "rex:$HOME/.config/rex"
     "wezterm:$HOME/.config/wezterm"
 )
 
