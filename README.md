@@ -24,7 +24,7 @@ This repository contains configurations for various tools including **Doom Emacs
 - `vimrc`: Vim configuration.
 - `wezterm/`: WezTerm configuration.
 - `ghostty/`: Ghostty configuration.
-- `rex/`: [Rex](https://www.superlogical.com/rex/docs) configuration (`init.lua`).
+- `rex/`: [Rex](https://www.superlogical.com/rex/docs) configuration (`init.lua`), plus a script and theme file for app settings (see [Rex](#rex)).
 - `starship.toml`: Starship prompt configuration.
 - `bat/`: `bat` (cat clone with wings) configuration.
 - `skk`: SKK dictionary and behavior settings.
@@ -98,6 +98,16 @@ For more details, see the `doom/` directory.
 - **Font:** UDEV Gothic NF.
 - **Theme:** Dracula.
 - **Features:** Optimized for high-resolution displays (e.g., 5K monitors).
+
+### Rex
+
+- **Keybindings:** Defined in `rex/init.lua`, mirroring the Tmux, Ghostty and WezTerm ones. Reload with `rex config reload`.
+- **Font & Theme:** `init.lua` can't set these yet, so `rex/apply-settings.sh` applies them to Rex.app through the `rex` CLI. With Rex.app running, run it once on a new machine and again after editing the values at the top of the script:
+  ```bash
+  ~/.dotfiles/rex/apply-settings.sh
+  ```
+  It needs `jq` and the UDEV Gothic NF font. Changes made in Rex's Settings window are not written back to the script.
+- **Theme files:** `rex/themes/` holds themes in Ghostty format. The script imports one only if Rex doesn't already have a theme by that name.
 
 ### Vim
 
